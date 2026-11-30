@@ -2,11 +2,11 @@
  title: include file
  description: include file
  services: iot-hub
- author: spelluru
+ author: vplauzon
  ms.service: azure-iot-hub
  ms.topic: include
  ms.date: 09/07/2018
- ms.author: spelluru
+ ms.author: vilauzon
  ms.custom: include file, devx-track-azurecli
 ---
 
