@@ -704,7 +704,7 @@ items:
             href: pricing-cost-drivers.md
           - name: Pricing calculator
             href: pricing-calculator.md
-          - name: Reserved capacity
+          - name: Reserved instances
             href: pricing-reserved-capacity.md
           - name: Understand reservation charges
             href: pricing-reservation-discount.md
